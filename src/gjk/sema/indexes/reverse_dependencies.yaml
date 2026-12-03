@@ -44,6 +44,7 @@ types:
       used_by:
       - layout.lite:013
       - layout.lite:014
+      - layout.lite:015
   derived.channel.gt:
     '000':
       used_by:
@@ -60,6 +61,7 @@ types:
       used_by:
       - layout.lite:013
       - layout.lite:014
+      - layout.lite:015
   flo.optimal.path:
     '000':
       used_by:
@@ -139,11 +141,16 @@ types:
     '006':
       used_by:
       - g.node.forest:002
+  gregorian.holiday:
+    '000':
+      used_by:
+      - residential.tou.tariff:000
   gw.state.machine:
     '000':
       used_by:
       - layout.lite:013
       - layout.lite:014
+      - layout.lite:015
   gw.tou.tariff:
     '000':
       used_by:
@@ -152,6 +159,7 @@ types:
     '000':
       used_by:
       - gw.tou.tariff:000
+      - tou.period.schedule:000
   gw.weather.channel.gt:
     '002':
       used_by:
@@ -350,6 +358,10 @@ types:
       used_by:
       - report.event:003
       - report.event:004
+  residential.tou.tariff:
+    '000':
+      used_by:
+      - layout.lite:015
   sim.pico.tank.module.component.gt:
     '000':
       used_by:
@@ -400,6 +412,7 @@ types:
       used_by:
       - layout.lite:013
       - layout.lite:014
+      - layout.lite:015
       - new.command.tree:003
   spaceheat.telemetry.quantity.projection:
     '000':
@@ -425,6 +438,18 @@ types:
     '101':
       used_by:
       - ticklist.reed.report:000
+  tou.delivery.price:
+    '000':
+      used_by:
+      - residential.tou.tariff:000
+  tou.period.schedule:
+    '000':
+      used_by:
+      - residential.tou.tariff:000
+  tou.season:
+    '000':
+      used_by:
+      - residential.tou.tariff:000
 enums:
   base.g.node.class:
     '000':
@@ -439,7 +464,13 @@ enums:
   day.of.week:
     '000':
       used_by:
+      - gregorian.holiday:000
       - gw.tou.window:000
+      - residential.tou.tariff:000
+  electric.utility:
+    '000':
+      used_by:
+      - residential.tou.tariff:000
   fsm.report.type:
     '000':
       used_by:
@@ -578,6 +609,10 @@ enums:
       - derived.channel.gt:003
       - gw.weather.channel.gt:002
       - gw1.unit.quantity.projection:001
+  holiday.observance:
+    '000':
+      used_by:
+      - residential.tou.tariff:000
   hz.calc.method:
     '001':
       used_by:
@@ -672,6 +707,12 @@ enums:
       - pico.tank.module.component.gt:010
       - pico.tank.module.component.gt:011
       - sim.pico.tank.module.component.gt:000
+  tou.period:
+    '000':
+      used_by:
+      - residential.tou.tariff:000
+      - tou.delivery.price:000
+      - tou.period.schedule:000
 formats:
   git.commit:
     used_by:
@@ -694,10 +735,17 @@ formats:
   hh.mm:
     used_by:
     - gw.tou.window:000
+  https.url:
+    used_by:
+    - residential.tou.tariff:000
   iana.timezone.str:
     used_by:
     - gw.tou.tariff:000
     - gw.weather.location.gt:001
+    - residential.tou.tariff:000
+  iso.date:
+    used_by:
+    - residential.tou.tariff:000
   left.right.dot:
     used_by:
     - atn.bid:001
@@ -773,6 +821,7 @@ formats:
     - layout.lite:012
     - layout.lite:013
     - layout.lite:014
+    - layout.lite:015
     - machine.states:000
     - new.command.tree:000
     - new.command.tree:001
@@ -787,6 +836,7 @@ formats:
     - report:001
     - report:002
     - report:003
+    - residential.tou.tariff:000
     - scada.params:000
     - scada.params:001
     - scada.params:002
@@ -814,6 +864,16 @@ formats:
     - bid:000
     - latest.price:000
     - latest.price:001
+  month.day:
+    used_by:
+    - gregorian.holiday:000
+    - tou.season:000
+  month.number:
+    used_by:
+    - gregorian.holiday:000
+  month.weekday.ordinal:
+    used_by:
+    - gregorian.holiday:000
   non.empty.string:
     used_by:
     - flo.recommendation:000
@@ -835,6 +895,9 @@ formats:
     - flo.tuning.bruce:003
     - gw.weather.channel.gt:002
     - gw.weather.forecast.bundle.gt:002
+  positive.float:
+    used_by:
+    - tou.delivery.price:000
   positive.int:
     used_by:
     - channel.config:000
@@ -986,6 +1049,7 @@ formats:
     - layout.lite:012
     - layout.lite:013
     - layout.lite:014
+    - layout.lite:015
     - machine.states:000
     - new.command.tree:000
     - new.command.tree:001
@@ -1101,6 +1165,7 @@ formats:
     - layout.lite:012
     - layout.lite:013
     - layout.lite:014
+    - layout.lite:015
     - pico.flow.module.component.gt:000
     - pico.tank.module.component.gt:000
     - pico.tank.module.component.gt:010

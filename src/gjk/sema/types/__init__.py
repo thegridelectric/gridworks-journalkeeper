@@ -21,6 +21,7 @@ from gjk.sema.types.g_node_forest import GNodeForest
 from gjk.sema.types.g_node_forest_request import GNodeForestRequest
 from gjk.sema.types.g_node_gt import GNodeGt
 from gjk.sema.types.glitch import Glitch
+from gjk.sema.types.gregorian_holiday import GregorianHoliday
 from gjk.sema.types.gridworks_event_problem import GridworksEventProblem
 from gjk.sema.types.gw1_tank_temp_calibration import Gw1TankTempCalibration
 from gjk.sema.types.gw1_tank_temp_calibration_map import Gw1TankTempCalibrationMap
@@ -65,6 +66,7 @@ from gjk.sema.types.price_quantity_unitless import PriceQuantityUnitless
 from gjk.sema.types.relay_actor_config import RelayActorConfig
 from gjk.sema.types.report import Report
 from gjk.sema.types.report_event import ReportEvent
+from gjk.sema.types.residential_tou_tariff import ResidentialTouTariff
 from gjk.sema.types.scada_params import ScadaParams
 from gjk.sema.types.sim_pico_tank_module_component_gt import (
     SimPicoTankModuleComponentGt,
@@ -82,6 +84,9 @@ from gjk.sema.types.ticklist_hall import TicklistHall
 from gjk.sema.types.ticklist_hall_report import TicklistHallReport
 from gjk.sema.types.ticklist_reed import TicklistReed
 from gjk.sema.types.ticklist_reed_report import TicklistReedReport
+from gjk.sema.types.tou_delivery_price import TouDeliveryPrice
+from gjk.sema.types.tou_period_schedule import TouPeriodSchedule
+from gjk.sema.types.tou_season import TouSeason
 from gjk.sema.types.weather_forecast import WeatherForecast
 
 __all__ = [
@@ -108,6 +113,7 @@ __all__ = [
     "GNodeForestRequest",
     "GNodeGt",
     "Glitch",
+    "GregorianHoliday",
     "GridworksEventProblem",
     "Gw1TankTempCalibration",
     "Gw1TankTempCalibrationMap",
@@ -150,6 +156,7 @@ __all__ = [
     "RelayActorConfig",
     "Report",
     "ReportEvent",
+    "ResidentialTouTariff",
     "ScadaParams",
     "SimPicoTankModuleComponentGt",
     "SingleMachineState",
@@ -163,5 +170,8 @@ __all__ = [
     "TicklistHallReport",
     "TicklistReed",
     "TicklistReedReport",
+    "TouDeliveryPrice",
+    "TouPeriodSchedule",
+    "TouSeason",
     "WeatherForecast",
 ]
