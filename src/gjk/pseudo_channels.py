@@ -27,6 +27,7 @@ from gjk.sema.types.old_versions.layout_lite_010 import LayoutLite010
 from gjk.sema.types.old_versions.layout_lite_011 import LayoutLite011
 from gjk.sema.types.old_versions.layout_lite_012 import LayoutLite012
 from gjk.sema.types.old_versions.layout_lite_013 import LayoutLite013
+from gjk.sema.types.old_versions.layout_lite_014 import LayoutLite014
 
 # Every layout.lite version JK persists natively, split by channel
 # projection: 001-006 are the historical SynthChannels-era versions
@@ -41,6 +42,7 @@ type SynthEraLayout = (
 )
 type DerivedEraLayout = (
     LayoutLite
+    | LayoutLite014
     | LayoutLite013
     | LayoutLite012
     | LayoutLite011
@@ -53,6 +55,7 @@ type ModernLayout = DerivedEraLayout | SynthEraLayout
 # The runtime forms, for isinstance.
 DERIVED_ERA_LAYOUTS = (
     LayoutLite,
+    LayoutLite014,
     LayoutLite013,
     LayoutLite012,
     LayoutLite011,
@@ -72,8 +75,8 @@ SYNTH_ERA_LAYOUTS = (
 MODERN_LAYOUTS = DERIVED_ERA_LAYOUTS + SYNTH_ERA_LAYOUTS
 # From 013 on a layout declares its StateMachines and stamps CreatedMs, and
 # its scada sends gw.house.operating.status itself.
-type DeclaredMachinesLayout = LayoutLite | LayoutLite013
-DECLARED_MACHINES_LAYOUTS = (LayoutLite, LayoutLite013)
+type DeclaredMachinesLayout = LayoutLite | LayoutLite014 | LayoutLite013
+DECLARED_MACHINES_LAYOUTS = (LayoutLite, LayoutLite014, LayoutLite013)
 
 
 def layout_created_ms(layout: ModernLayout) -> int:

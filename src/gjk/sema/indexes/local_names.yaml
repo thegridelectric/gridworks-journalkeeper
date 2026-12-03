@@ -3,6 +3,7 @@ enums:
   base.g.node.class: base.g.node.class
   change.relay.state: change.relay.state
   day.of.week: day.of.week
+  electric.utility: electric.utility
   five.v.boss.state: five.v.boss.state
   fsm.report.type: fsm.report.type
   g.node.status: g.node.status
@@ -34,6 +35,7 @@ enums:
   gw1.unit: gw1.unit
   gw2.lc.top.state: gw2.lc.top.state
   heat.pump.control: heat.pump.control
+  holiday.observance: holiday.observance
   hp.boss.state: hp.boss.state
   hp.loop.keep.send: hp.loop.keep.send
   hz.calc.method: hz.calc.method
@@ -55,6 +57,7 @@ enums:
   store.flow.relay: store.flow.relay
   ta.validation.state: ta.validation.state
   temp.calc.method: temp.calc.method
+  tou.period: tou.period
   valve.open.or.closed: valve.open.or.closed
   zone.call.source: zone.call.source
 types:
@@ -81,6 +84,7 @@ types:
   g.node.forest.request: g.node.forest.request
   g.node.gt: g.node.gt
   glitch: glitch
+  gregorian.holiday: gregorian.holiday
   gridworks.event.problem: gridworks.event.problem
   gw.alert: gw.alert
   gw.hack.alert.silences: gw.hack.alert.silences
@@ -123,6 +127,7 @@ types:
   relay.actor.config: relay.actor.config
   report: report
   report.event: report.event
+  residential.tou.tariff: residential.tou.tariff
   scada.params: scada.params
   sim.pico.tank.module.component.gt: sim.pico.tank.module.component.gt
   single.machine.state: single.machine.state
@@ -136,4 +141,7 @@ types:
   ticklist.hall.report: ticklist.hall.report
   ticklist.reed: ticklist.reed
   ticklist.reed.report: ticklist.reed.report
+  tou.delivery.price: tou.delivery.price
+  tou.period.schedule: tou.period.schedule
+  tou.season: tou.season
   weather.forecast: weather.forecast

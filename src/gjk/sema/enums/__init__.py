@@ -2,6 +2,7 @@ from gjk.sema.enums.aquastat_control_state import AquastatControlState
 from gjk.sema.enums.base_g_node_class import BaseGNodeClass
 from gjk.sema.enums.change_relay_state import ChangeRelayState
 from gjk.sema.enums.day_of_week import DayOfWeek
+from gjk.sema.enums.electric_utility import ElectricUtility
 from gjk.sema.enums.five_v_boss_state import FiveVBossState
 from gjk.sema.enums.fsm_report_type import FsmReportType
 from gjk.sema.enums.g_node_status import GNodeStatus
@@ -37,6 +38,7 @@ from gjk.sema.enums.gw_standby_posture import GwStandbyPosture
 from gjk.sema.enums.gw_top_state import GwTopState
 from gjk.sema.enums.gw_weather_forecast_fidelity import GwWeatherForecastFidelity
 from gjk.sema.enums.heat_pump_control import HeatPumpControl
+from gjk.sema.enums.holiday_observance import HolidayObservance
 from gjk.sema.enums.hp_boss_state import HpBossState
 from gjk.sema.enums.hp_loop_keep_send import HpLoopKeepSend
 from gjk.sema.enums.hz_calc_method import HzCalcMethod
@@ -58,6 +60,7 @@ from gjk.sema.enums.spruce_hack_hp_state import SpruceHackHpState
 from gjk.sema.enums.store_flow_relay import StoreFlowRelay
 from gjk.sema.enums.ta_validation_state import TaValidationState
 from gjk.sema.enums.temp_calc_method import TempCalcMethod
+from gjk.sema.enums.tou_period import TouPeriod
 from gjk.sema.enums.valve_open_or_closed import ValveOpenOrClosed
 from gjk.sema.enums.zone_call_source import ZoneCallSource
 
@@ -66,6 +69,7 @@ __all__ = [
     "BaseGNodeClass",
     "ChangeRelayState",
     "DayOfWeek",
+    "ElectricUtility",
     "FiveVBossState",
     "FsmReportType",
     "GNodeStatus",
@@ -97,6 +101,7 @@ __all__ = [
     "GwTopState",
     "GwWeatherForecastFidelity",
     "HeatPumpControl",
+    "HolidayObservance",
     "HpBossState",
     "HpLoopKeepSend",
     "HzCalcMethod",
@@ -118,6 +123,7 @@ __all__ = [
     "StoreFlowRelay",
     "TaValidationState",
     "TempCalcMethod",
+    "TouPeriod",
     "ValveOpenOrClosed",
     "ZoneCallSource",
 ]
