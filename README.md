@@ -198,6 +198,28 @@ logs land in the XDG state dir:
 
 ---
 
+## The image
+
+Each push to `main` that changes the code, the lock or the image files
+builds one image for linux/amd64 and linux/arm64 and pushes it to
+`ghcr.io/thegridelectric/gjk`, tagged `<YYYYMMDD>__<short sha>` (the
+commit's UTC date and its first seven hex) and `latest`. Pin the dated
+tag; the full commit sha is inside the image as the label
+`org.opencontainers.image.revision`.
+
+The image runs `run_journal_keeper.py`, the same entry the systemd unit
+runs. Every setting is a `GJK_` environment variable; there is no `.env`
+in the image. The keeper's state is its database, so the image has no
+volume:
+
+```
+docker run --env-file journal.env ghcr.io/thegridelectric/gjk:<tag>
+```
+
+A local build is `docker build -t gjk:<YYYYMMDD>__<short sha>__dirty .`:
+no registry prefix, so it cannot be pushed by mistake, and the `__dirty`
+suffix says the tree it came from is not a commit.
+
 ## Publishing a release
 
 JournalKeeper uses **tag-driven releases**. The version in
