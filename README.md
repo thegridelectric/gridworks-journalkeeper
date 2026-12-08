@@ -200,11 +200,13 @@ logs land in the XDG state dir:
 
 ## The image
 
-Each push to `main` that changes the code, the lock or the image files
-builds one image for linux/amd64 and linux/arm64 and pushes it to
-`ghcr.io/thegridelectric/gjk`, tagged `<YYYYMMDD>__<short sha>` (the
-commit's UTC date and its first seven hex) and `latest`. Pin the dated
-tag; the full commit sha is inside the image as the label
+Every push that changes the code, the lock or the image files builds
+one image for linux/amd64 and linux/arm64, each platform on its own
+runner, and pushes it to `ghcr.io/thegridelectric/gjk`, tagged
+`<YYYYMMDD>__<short sha>` (the commit's UTC date and its first seven
+hex); a push to `main` also moves `latest`. A branch's image is what an
+experiment pins before the branch merges. Pin the dated tag; the full
+commit sha is inside the image as the label
 `org.opencontainers.image.revision`.
 
 The image runs `run_journal_keeper.py`, the same entry the systemd unit
