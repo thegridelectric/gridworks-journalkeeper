@@ -45,6 +45,7 @@ types:
       - layout.lite:013
       - layout.lite:014
       - layout.lite:015
+      - layout.lite:016
   derived.channel.gt:
     '000':
       used_by:
@@ -62,6 +63,7 @@ types:
       - layout.lite:013
       - layout.lite:014
       - layout.lite:015
+      - layout.lite:016
   flo.optimal.path:
     '000':
       used_by:
@@ -151,6 +153,7 @@ types:
       - layout.lite:013
       - layout.lite:014
       - layout.lite:015
+      - layout.lite:016
   gw.tou.tariff:
     '000':
       used_by:
@@ -362,6 +365,7 @@ types:
     '000':
       used_by:
       - layout.lite:015
+      - layout.lite:016
   sim.pico.tank.module.component.gt:
     '000':
       used_by:
@@ -414,6 +418,10 @@ types:
       - layout.lite:014
       - layout.lite:015
       - new.command.tree:003
+    '304':
+      used_by:
+      - layout.lite:016
+      - new.command.tree:004
   spaceheat.telemetry.quantity.projection:
     '000':
       used_by:
@@ -543,6 +551,10 @@ enums:
       used_by:
       - new.command.tree:003
       - spaceheat.node.gt:303
+    '015':
+      used_by:
+      - new.command.tree:004
+      - spaceheat.node.gt:304
   gw1.emission.method:
     '000':
       used_by:
@@ -732,6 +744,7 @@ formats:
     - spaceheat.node.gt:301
     - spaceheat.node.gt:302
     - spaceheat.node.gt:303
+    - spaceheat.node.gt:304
   hh.mm:
     used_by:
     - gw.tou.window:000
@@ -822,11 +835,13 @@ formats:
     - layout.lite:013
     - layout.lite:014
     - layout.lite:015
+    - layout.lite:016
     - machine.states:000
     - new.command.tree:000
     - new.command.tree:001
     - new.command.tree:002
     - new.command.tree:003
+    - new.command.tree:004
     - relay.actor.config:001
     - relay.actor.config:002
     - report.event:000
@@ -953,6 +968,7 @@ formats:
     - spaceheat.node.gt:301
     - spaceheat.node.gt:302
     - spaceheat.node.gt:303
+    - spaceheat.node.gt:304
     - synth.channel.gt:000
   positive.int.as.str:
     used_by:
@@ -991,6 +1007,7 @@ formats:
     - spaceheat.node.gt:301
     - spaceheat.node.gt:302
     - spaceheat.node.gt:303
+    - spaceheat.node.gt:304
     - synth.channel.gt:000
     - ticklist.hall.report:000
     - ticklist.reed.report:000
@@ -1050,11 +1067,13 @@ formats:
     - layout.lite:013
     - layout.lite:014
     - layout.lite:015
+    - layout.lite:016
     - machine.states:000
     - new.command.tree:000
     - new.command.tree:001
     - new.command.tree:002
     - new.command.tree:003
+    - new.command.tree:004
     - report.event:000
     - report.event:002
     - report.event:003
@@ -1166,6 +1185,7 @@ formats:
     - layout.lite:013
     - layout.lite:014
     - layout.lite:015
+    - layout.lite:016
     - pico.flow.module.component.gt:000
     - pico.tank.module.component.gt:000
     - pico.tank.module.component.gt:010
@@ -1192,5 +1212,6 @@ formats:
     - spaceheat.node.gt:301
     - spaceheat.node.gt:302
     - spaceheat.node.gt:303
+    - spaceheat.node.gt:304
     - synth.channel.gt:000
     - weather.forecast:000
