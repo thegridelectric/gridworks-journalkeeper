@@ -31,6 +31,7 @@ from gjk.sema.types.old_versions.layout_lite_011 import LayoutLite011
 from gjk.sema.types.old_versions.layout_lite_012 import LayoutLite012
 from gjk.sema.types.old_versions.layout_lite_013 import LayoutLite013
 from gjk.sema.types.old_versions.layout_lite_014 import LayoutLite014
+from gjk.sema.types.old_versions.layout_lite_015 import LayoutLite015
 
 
 class LayoutLitePersistor:
@@ -326,6 +327,11 @@ class LayoutLitePersistor:
         return self.persist(from_alias, layout)
 
     def persist_v015(
+        self, from_alias: str, time_received: datetime, layout: LayoutLite015
+    ):
+        return self.persist(from_alias, layout)
+
+    def persist_v016(
         self, from_alias: str, time_received: datetime, layout: LayoutLite
     ):
         return self.persist(from_alias, layout)

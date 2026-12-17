@@ -1,6 +1,6 @@
 metadata:
   generated_from: indexes/public_registry.yaml
-  generated_at: '2026-12-03T21:01:47Z'
+  generated_at: '2026-12-16T20:52:44Z'
   note: Transitive closure of initial_targets
 initial_targets:
 - report.event:000
@@ -22,6 +22,7 @@ initial_targets:
 - layout.lite:013
 - layout.lite:014
 - layout.lite:015
+- layout.lite:016
 - glitch:000
 - flo.params:000
 - flo.params:001
@@ -52,6 +53,7 @@ initial_targets:
 - new.command.tree:001
 - new.command.tree:002
 - new.command.tree:003
+- new.command.tree:004
 - slow.contract.rejection:000
 - g.node.forest:000
 - g.node.forest:001
@@ -236,6 +238,8 @@ worklist:
         path: definitions/enums/gw1.actor.class/013.yaml
       '014':
         path: definitions/enums/gw1.actor.class/014.yaml
+      '015':
+        path: definitions/enums/gw1.actor.class/015.yaml
     gw1.emission.method:
       '000':
         path: definitions/enums/gw1.emission.method/000.yaml
@@ -649,6 +653,8 @@ worklist:
         path: definitions/types/layout.lite/014.yaml
       '015':
         path: definitions/types/layout.lite/015.yaml
+      '016':
+        path: definitions/types/layout.lite/016.yaml
     machine.states:
       '000':
         path: definitions/types/machine.states/000.yaml
@@ -661,6 +667,8 @@ worklist:
         path: definitions/types/new.command.tree/002.yaml
       '003':
         path: definitions/types/new.command.tree/003.yaml
+      '004':
+        path: definitions/types/new.command.tree/004.yaml
     pico.flow.module.component.gt:
       '000':
         path: definitions/types/pico.flow.module.component.gt/000.yaml
@@ -747,6 +755,8 @@ worklist:
         path: definitions/types/spaceheat.node.gt/302.yaml
       '303':
         path: definitions/types/spaceheat.node.gt/303.yaml
+      '304':
+        path: definitions/types/spaceheat.node.gt/304.yaml
     spaceheat.telemetry.quantity.projection:
       '000':
         path: definitions/types/spaceheat.telemetry.quantity.projection/000.yaml

@@ -30,7 +30,7 @@ initial_targets:
       # Every version a scada has sent or sends: the walk-back extends this
       # backward; 002/003 are historical back-fill versions the S3 archive
       # still carries and JK must decode.
-      versions: ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015"]
+      versions: ["001", "002", "003", "004", "005", "006", "007", "008", "009", "010", "011", "012", "013", "014", "015", "016"]
     glitch:
       include_all_versions: true
     flo.params:
@@ -54,7 +54,7 @@ initial_targets:
     energy.instruction:
       include_all_versions: true
     new.command.tree:
-      versions: ["000", "001", "002", "003"]
+      versions: ["000", "001", "002", "003", "004"]
     # A scada's refusal of an LTN's slow dispatch contract offer.
     slow.contract.rejection: {}
     g.node.forest:      # grid-node-registry's broadcast projection

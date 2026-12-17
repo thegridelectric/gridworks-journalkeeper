@@ -1,6 +1,6 @@
 metadata:
   registry_version: "1.0"
-  last_updated: "2026-12-03T19:40:00Z"
+  last_updated: "2026-12-16T15:10:00Z"
   maintainer: "gridworks-energy"
 
 formats:
@@ -392,12 +392,18 @@ enums:
         status: "published"
 
   gw1.actor.class:
-    latest_version: "014"
+    latest_version: "015"
     owner: gridworks-energy
     enum_type: "versioned"
     description: "Classification of actors in the GridWorks SCADA system."
 
     versions:
+      "015":
+        schema_url: "https://schemas.electricity.works/enums/gw1.actor.class/015"
+        created: "2026-12-14T14:00:00Z"
+        status: "published"
+        added_values:
+          - "I2cCtReader"
       "014":
         schema_url: "https://schemas.electricity.works/enums/gw1.actor.class/014"
         created: "2026-09-08T21:20:00Z"
@@ -2453,12 +2459,27 @@ types:
             - "uuid4.str"
 
   layout.lite:
-    latest_version: "015"
+    latest_version: "016"
     owner: gridworks-energy
     versioning_strategy: "literal"
     description: "Runtime projection of the active SCADA context used to interpret reports, snapshots, and control-adjacent messages."
 
     versions:
+      "016":
+        schema_url: "https://schemas.electricity.works/types/layout.lite/016"
+        created: "2026-12-14T14:00:00Z"
+        status: "published"
+        summary: "- ShNodes: spaceheat.node.gt:303 -> 304"
+        direct_dependencies:
+          structural:
+            - "data.channel.gt:004"
+            - "derived.channel.gt:003"
+            - "gw.state.machine:000"
+            - "left.right.dot"
+            - "residential.tou.tariff:000"
+            - "spaceheat.node.gt:304"
+            - "utc.milliseconds"
+            - "uuid4.str"
       "015":
         schema_url: "https://schemas.electricity.works/types/layout.lite/015"
         created: "2026-12-01T13:45:00Z"
@@ -2775,12 +2796,24 @@ types:
             - "relay.closed.or.open:000"
 
   new.command.tree:
-    latest_version: "003"
+    latest_version: "004"
     owner: gridworks-energy
     versioning_strategy: "literal"
     description: "Full set of SpaceheatNodes describing a SCADA node's actor command hierarchy, sent to its LeafTransactiveNode."
 
     versions:
+      "004":
+        schema_url: "https://schemas.electricity.works/types/new.command.tree/004"
+        created: "2026-12-14T14:00:00Z"
+        status: "published"
+        summary: "- ShNodes: spaceheat.node.gt:303 -> 304"
+        direct_dependencies:
+          structural:
+            - "left.right.dot"
+            - "spaceheat.node.gt:304"
+            - "utc.milliseconds"
+          axiom:
+            - "gw1.actor.class:015"
       "003":
         schema_url: "https://schemas.electricity.works/types/new.command.tree/003"
         created: "2026-09-08T21:20:00Z"
@@ -3308,12 +3341,24 @@ types:
             - "uuid4.str"
 
   spaceheat.node.gt:
-    latest_version: "303"
+    latest_version: "304"
     owner: gridworks-energy
     versioning_strategy: "literal"
     description: "A Spaceheat node representing a named element in the SCADA system."
 
     versions:
+      "304":
+        schema_url: "https://schemas.electricity.works/types/spaceheat.node.gt/304"
+        created: "2026-12-14T14:00:00Z"
+        status: "published"
+        summary: "- ActorClass: gw1.actor.class:014 -> 015 (adds I2cCtReader)"
+        direct_dependencies:
+          structural:
+            - "gw1.actor.class:015"
+            - "handle.name"
+            - "positive.int"
+            - "spaceheat.name"
+            - "uuid4.str"
       "303":
         schema_url: "https://schemas.electricity.works/types/spaceheat.node.gt/303"
         created: "2026-09-08T21:20:00Z"

@@ -6,7 +6,7 @@ from gjk.sema.property_format import HandleName
 from gjk.sema.property_format import PositiveInt
 from gjk.sema.property_format import SpaceheatName
 from gjk.sema.property_format import UUID4Str
-from gjk.sema.types.spaceheat_node_gt import SpaceheatNodeGt
+from gjk.sema.types.old_versions.spaceheat_node_gt_303 import SpaceheatNodeGt303
 
 
 class SpaceheatNodeGt302(SemaType):
@@ -75,10 +75,10 @@ class SpaceheatNodeGt302(SemaType):
             )
         return self
 
-    def upgrade(self) -> SpaceheatNodeGt:
+    def upgrade(self) -> SpaceheatNodeGt303:
         """
         - ActorClass: gw1.actor.class:013 -> 014 (adds FiveVBoss)
         """
         data = self.model_dump()
         data["version"] = "303"
-        return SpaceheatNodeGt.model_validate(data)
+        return SpaceheatNodeGt303.model_validate(data)
